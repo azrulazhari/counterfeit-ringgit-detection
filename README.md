@@ -22,17 +22,17 @@ The Tkinter GUI accepts PNG, JPG, JPEG, and BMP images and shows a preview, dete
 
 ## Application Screenshots
 
-These historical screenshots are cropped from the original university FYP report. Opaque blocks cover university branding, banknote imagery, and visible serial details. The displayed verdicts come from individual historical test cases and do not provide an independent accuracy estimate.
+These are original historical screenshots cropped from the university FYP report. They retain the original interface, branding, banknote imagery, and displayed results. Keep these images private until redistribution permission is confirmed. The verdicts document individual historical cases. Independent classification accuracy remains unevaluated.
 
-![Historical main interface with an empty preview, Upload Image button, disabled verification, and university branding covered](docs/images/main-interface.png)
+![Historical main interface with an empty preview, Upload Image button, disabled verification, and university branding](docs/images/main-interface.png)
 
 *Figure 5.3. Main interface before an image is uploaded.*
 
-![Historical verification screen displaying Genuine with the banknote and visual evidence images covered](docs/images/genuine-detection.png)
+![Historical verification screen displaying Genuine with a banknote preview and ORB and SSIM evidence panels](docs/images/genuine-detection.png)
 
 *Figure 6.1. The original application displayed `GENUINE` for this report case.*
 
-![Historical verification screen displaying Counterfeit with banknote and diagnostic crops covered](docs/images/counterfeit-detection.png)
+![Historical verification screen displaying Counterfeit with a banknote preview and feature-analysis panels](docs/images/counterfeit-detection.png)
 
 *Figure 6.2. The original application displayed `COUNTERFEIT` for this report case.*
 
