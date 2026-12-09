@@ -1,0 +1,9 @@
+{
+  "orb_score_genuine": 55,
+  "min_good_matches": 120,
+  "min_inlier_ratio": 0.75,
+  "ssim_soft": 35,
+  "ssim_very_low": 2,
+  "orb_very_low": 15,
+  "good_very_low": 140
+}
