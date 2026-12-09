@@ -1,6 +1,6 @@
 # Historical application screenshots
 
-These original historical application screenshots are cropped from the university FYP report. The images retain university branding, banknote previews, and any serial details visible in the original captures. Keep them private until redistribution permission is confirmed. Displayed verdicts and scores are historical observations from individual test cases. See [evaluation](evaluation.md) for the scope of verified regression results.
+These original historical application screenshots are cropped from the university FYP report. The images retain university branding, banknote previews, and any serial details visible in the original captures. The project author has confirmed permission to share these existing screenshots in this public portfolio. Anyone wishing to redistribute them separately must confirm their own permissions. Displayed verdicts and scores are historical observations from individual test cases. See [evaluation](evaluation.md) for the scope of verified regression results.
 
 ## Upload and routing
 

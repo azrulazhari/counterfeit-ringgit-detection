@@ -1,6 +1,6 @@
 # Private reference dataset
 
-The application uses local, processed reference images grouped by denomination, side, split, and authenticity label. Private reference files, standalone sample photos, templates, runtime diagnostics, and OCR logs are excluded from the portfolio. The historical figures embedded in the [screenshot gallery](screenshots.md) are for private review pending redistribution permission.
+The application uses local, processed reference images grouped by denomination, side, split, and authenticity label. Private reference files, standalone sample photos, templates, runtime diagnostics, and OCR logs are excluded from the portfolio. The project author has confirmed permission to share the historical figures already included in the [screenshot gallery](screenshots.md) in this public portfolio. Private reference data and other unpublished assets remain outside that permission. Third-party reuse requires separate authorization.
 
 ## Canonical layout
 

@@ -24,7 +24,7 @@ The Tkinter GUI accepts PNG, JPG, JPEG, and BMP images and shows a preview, dete
 
 ## Application Screenshots
 
-These are original historical screenshots cropped from the university FYP report. They retain the original interface, branding, banknote imagery, and displayed results. Keep these images private until redistribution permission is confirmed. The verdicts document individual historical cases. Independent classification accuracy remains unevaluated.
+These are original historical screenshots cropped from the university FYP report. They retain the original interface, branding, banknote imagery, and displayed results. The project author has confirmed permission to publish the FYP source code and these screenshots in this portfolio. That permission applies to this portfolio and does not grant third parties redistribution rights. The verdicts document individual historical cases. Independent classification accuracy remains unevaluated.
 
 ![Historical main interface with an empty preview, Upload Image button, disabled verification, and university branding](docs/images/main-interface.png)
 
