@@ -3,9 +3,11 @@
 ![Python 3.10](https://img.shields.io/badge/Python-3.10-3776AB)
 ![Computer vision with OpenCV](https://img.shields.io/badge/Computer%20vision-OpenCV-5C3EE8)
 ![OCR with Tesseract](https://img.shields.io/badge/OCR-Tesseract-4B5563)
-![Phase 3 local tests: 15 passed](https://img.shields.io/badge/Phase%203%20local%20tests-15%20passed-22863A)
+[![GitHub Actions CI](https://github.com/azrulazhari/counterfeit-ringgit-detection/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/azrulazhari/counterfeit-ringgit-detection/actions/workflows/ci.yml)
 
 A Python desktop application that compares photographs of RM50 and RM100 banknotes against local reference images. It detects the denomination and side, combines visual matching scores, and checks serial-number evidence on back images.
+
+**First Runner-Up — SDG Project Competition (University Level)**
 
 **This is an academic research prototype. It is not a certified banknote authentication system.**
 
@@ -102,12 +104,10 @@ Install Tesseract with English language data before verifying back images. Suppl
 
 ## Verification and limitations
 
-Phase 3 verified **15 automated tests** in a clean **Python 3.10.19** environment, a Tk GUI launch on **macOS 15.5 Apple Silicon**, and **Tesseract 5.5.2**. One private regression sample per denomination and side matched the original implementation. Native Windows and Linux execution and native PaddleOCR inference remain unverified. See the [evaluation report](docs/evaluation.md) for test scope and reproduction commands.
+All **15 automated tests** passed in a clean **Python 3.10.19** environment. Local checks also verified the Tk GUI launch on **macOS 15.5 Apple Silicon** and **Tesseract 5.5.2**. One private regression sample per denomination and side matched the original implementation. Native Windows and Linux execution and native PaddleOCR inference remain unverified. See the [evaluation report](docs/evaluation.md) for test scope and reproduction commands.
 
 The prototype covers two denominations and depends on the reference set and photo quality. Low-quality images can weaken visual matches or serial reads. The historical train/test split contains overlapping images, so historical accuracy figures are withheld. Future work includes independent note-level evaluation, capture-quality checks, and native desktop testing on Windows and Linux.
 
 ## Recognition and credits
-
-**First Runner-Up — SDG Project Competition (University Level)**
 
 Computer Science Final Year Project by **Azrul Gani Bin Mohamed Azhari**, UOW Malaysia KDU Penang University College. Supervised by **Prof. Dr. J. Joshua Thomas**, acknowledged for guidance during the project.
